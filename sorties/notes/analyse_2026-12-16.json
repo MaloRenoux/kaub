@@ -6,12 +6,12 @@
   "KAUB": {
    "station": "KAUB",
    "nom": "Kaub (Rhin moyen)",
-   "niveau_cm": 200.0,
-   "horodatage": "2026-12-16T02:30:00+01:00",
-   "debit_m3s": 1470.0,
-   "tendance_7j_cm_par_jour": 23.4,
+   "niveau_cm": 196.0,
+   "horodatage": "2026-12-16T17:15:00+01:00",
+   "debit_m3s": 1460.0,
+   "tendance_7j_cm_par_jour": 23.3,
    "minimum_30j_cm": 59.0,
-   "profondeur_chenal_cm": 313.0,
+   "profondeur_chenal_cm": 309.0,
    "bateau_type": "automoteur vrac de 2 000 t",
    "taux_chargement": 1.0,
    "bateaux_pour_un": 1.0,
@@ -37,27 +37,27 @@
     "jalons": [
      {
       "date": "2026-12-23",
-      "bas_p10_cm": 104.0,
-      "median_cm": 110.0,
-      "haut_p90_cm": 119.0
+      "bas_p10_cm": 103.0,
+      "median_cm": 108.0,
+      "haut_p90_cm": 121.0
      },
      {
       "date": "2026-12-30",
-      "bas_p10_cm": 82.0,
-      "median_cm": 119.0,
-      "haut_p90_cm": 174.0
+      "bas_p10_cm": 86.0,
+      "median_cm": 99.0,
+      "haut_p90_cm": 124.0
      },
      {
       "date": "2027-01-06",
-      "bas_p10_cm": 53.0,
-      "median_cm": 111.0,
-      "haut_p90_cm": 161.0
+      "bas_p10_cm": 52.0,
+      "median_cm": 115.0,
+      "haut_p90_cm": 165.0
      },
      {
       "date": "2027-01-13",
       "bas_p10_cm": -3.0,
       "median_cm": 82.0,
-      "haut_p90_cm": 169.0
+      "haut_p90_cm": 164.0
      },
      {
       "date": "2027-01-20",
@@ -66,20 +66,20 @@
       "haut_p90_cm": 174.0
      }
     ],
-    "proba_chargement_sous_moitie_7j_dans_3_semaines": 0.12,
+    "proba_chargement_sous_moitie_7j_dans_3_semaines": 0.1,
     "proba_sous_navigation_risquee_7j_dans_3_semaines": 0.0,
-    "proba_au_dessus_moitie_dans_2_semaines": 0.84
+    "proba_au_dessus_moitie_dans_2_semaines": 0.9
    }
   },
   "DUISBURG-RUHRORT": {
    "station": "DUISBURG-RUHRORT",
    "nom": "Duisburg-Ruhrort (Rhin inférieur)",
-   "niveau_cm": 430.0,
-   "horodatage": "2026-12-16T02:30:00+01:00",
-   "debit_m3s": 2240.0,
-   "tendance_7j_cm_par_jour": 32.2,
+   "niveau_cm": 415.0,
+   "horodatage": "2026-12-16T17:15:00+01:00",
+   "debit_m3s": 2130.0,
+   "tendance_7j_cm_par_jour": 31.6,
    "minimum_30j_cm": 195.0,
-   "profondeur_chenal_cm": 483.0,
+   "profondeur_chenal_cm": 468.0,
    "bateau_type": "automoteur vrac de 2 000 t",
    "taux_chargement": 1.0,
    "bateaux_pour_un": 1.0,
@@ -105,27 +105,27 @@
     "jalons": [
      {
       "date": "2026-12-23",
-      "bas_p10_cm": 287.0,
-      "median_cm": 300.0,
-      "haut_p90_cm": 325.0
+      "bas_p10_cm": 280.0,
+      "median_cm": 287.0,
+      "haut_p90_cm": 313.0
      },
      {
       "date": "2026-12-30",
-      "bas_p10_cm": 263.0,
-      "median_cm": 343.0,
-      "haut_p90_cm": 436.0
+      "bas_p10_cm": 259.0,
+      "median_cm": 295.0,
+      "haut_p90_cm": 355.0
      },
      {
       "date": "2027-01-06",
-      "bas_p10_cm": 225.0,
-      "median_cm": 323.0,
-      "haut_p90_cm": 408.0
+      "bas_p10_cm": 223.0,
+      "median_cm": 328.0,
+      "haut_p90_cm": 411.0
      },
      {
       "date": "2027-01-13",
-      "bas_p10_cm": 153.0,
-      "median_cm": 291.0,
-      "haut_p90_cm": 437.0
+      "bas_p10_cm": 152.0,
+      "median_cm": 289.0,
+      "haut_p90_cm": 424.0
      },
      {
       "date": "2027-01-20",
@@ -143,17 +143,17 @@
  "prix": {
   "gaz_ttf": {
    "produit": "gaz_ttf",
-   "valeur": 71.03,
+   "valeur": 66.965,
    "unite": "EUR/MWh",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "source": "Yahoo Finance, TTF=F (contrat à terme TTF)",
    "approximation": false
   },
   "carbone_eua": {
    "produit": "carbone_eua",
-   "valeur": 77.07,
+   "valeur": 77.09,
    "unite": "EUR/t CO2",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "source": "Yahoo Finance, CO2.L (titre adossé à des quotas EUA)",
    "approximation": true
   },
@@ -176,18 +176,18 @@
  },
  "pluie": {
   "cumul_7j_mm": {
-   "Bâle (Rhin alpin)": 6.0,
-   "Karlsruhe (Rhin supérieur)": 8.0,
-   "Francfort (bassin du Main)": 12.0,
-   "Trèves (bassin de la Moselle)": 10.0,
-   "Kaub (Rhin moyen)": 6.0
+   "Bâle (Rhin alpin)": 44.0,
+   "Karlsruhe (Rhin supérieur)": 20.0,
+   "Francfort (bassin du Main)": 15.0,
+   "Trèves (bassin de la Moselle)": 12.0,
+   "Kaub (Rhin moyen)": 8.0
   },
   "cumul_14j_mm": {
-   "Bâle (Rhin alpin)": 12.0,
-   "Karlsruhe (Rhin supérieur)": 17.0,
-   "Francfort (bassin du Main)": 22.0,
-   "Trèves (bassin de la Moselle)": 29.0,
-   "Kaub (Rhin moyen)": 17.0
+   "Bâle (Rhin alpin)": 56.0,
+   "Karlsruhe (Rhin supérieur)": 41.0,
+   "Francfort (bassin du Main)": 24.0,
+   "Trèves (bassin de la Moselle)": 23.0,
+   "Kaub (Rhin moyen)": 18.0
   },
   "source": "Open-Meteo, prévision météo"
  },
@@ -199,7 +199,7 @@
    "consommation_t_jour": 1000.0,
    "niveau_alerte": "ROUGE",
    "raisons_alerte": [
-    "rupture d'approvisionnement dans 32 % des scénarios sans action"
+    "rupture d'approvisionnement dans 36 % des scénarios sans action"
    ],
    "cout_rendu": {
     "usine": "A",
@@ -210,8 +210,8 @@
      "peniche": {
       "disponible": true,
       "station": "KAUB",
-      "niveau_cm": 200.0,
-      "profondeur_chenal_cm": 313.0,
+      "niveau_cm": 196.0,
+      "profondeur_chenal_cm": 309.0,
       "taux_chargement": 1.0,
       "bateaux_pour_un": 1.0,
       "multiplicateur_fret": 1.0,
@@ -239,10 +239,10 @@
     "valeur_produits_eur_t": 380.0,
     "ble_rendu_eur_t": 239.21,
     "dont_fret_moyen_eur_t": 12.21,
-    "gaz_eur_t": 63.93,
+    "gaz_eur_t": 60.27,
     "carbone_eur_t": 3.5,
-    "marge_eur_t": 73.36,
-    "marge_eur_jour": 73360.0
+    "marge_eur_t": 77.02,
+    "marge_eur_jour": 77018.0
    },
    "sensibilites": {
     "base": {
@@ -250,30 +250,30 @@
      "valeur_produits_eur_t": 380.0,
      "ble_rendu_eur_t": 239.21,
      "dont_fret_moyen_eur_t": 12.21,
-     "gaz_eur_t": 63.93,
+     "gaz_eur_t": 60.27,
      "carbone_eur_t": 3.5,
-     "marge_eur_t": 73.36,
-     "marge_eur_jour": 73360.0
+     "marge_eur_t": 77.02,
+     "marge_eur_jour": 77018.0
     },
     "gaz_plus_20pct": {
-     "marge_eur_t": 60.57,
-     "ecart_eur_t": -12.79,
-     "ecart_eur_jour": -12790.0
+     "marge_eur_t": 64.96,
+     "ecart_eur_t": -12.06,
+     "ecart_eur_jour": -12060.0
     },
     "ble_plus_10eur": {
-     "marge_eur_t": 63.36,
+     "marge_eur_t": 67.02,
      "ecart_eur_t": -10.0,
      "ecart_eur_jour": -10000.0
     },
-    "rhin_a_180cm": {
-     "marge_eur_t": 73.19,
-     "ecart_eur_t": -0.17,
-     "ecart_eur_jour": -170.0
+    "rhin_a_176cm": {
+     "marge_eur_t": 76.73,
+     "ecart_eur_t": -0.29,
+     "ecart_eur_jour": -290.0
     },
     "combine": {
-     "marge_eur_t": 60.4,
-     "ecart_eur_t": -12.96,
-     "ecart_eur_jour": -12960.0
+     "marge_eur_t": 64.67,
+     "ecart_eur_t": -12.35,
+     "ecart_eur_jour": -12350.0
     }
    },
    "autonomie": {
@@ -288,77 +288,77 @@
     {
      "option": "Camions d'appoint",
      "description": "Appeler jusqu'à 400 t/jour de camions (33 €/t de fret) dès que le stock passe sous sa cible (délai 2 jours).",
-     "cout_moyen_eur": 754256.0,
-     "cout_p90_eur": 855575.0,
-     "transport_moyen_eur_t": 19.7,
-     "proba_rupture": 0.06,
-     "rupture_moyenne_t": 47.0,
+     "cout_moyen_eur": 758288.0,
+     "cout_p90_eur": 857067.0,
+     "transport_moyen_eur_t": 19.9,
+     "proba_rupture": 0.08,
+     "rupture_moyenne_t": 37.0,
      "stock_min_jours_median": 7.0,
      "nb_scenarios": 50,
-     "ecart_vs_statu_quo_eur": -57464.0,
+     "ecart_vs_statu_quo_eur": -65991.0,
      "sans_effet": false
     },
     {
      "option": "Basculer 30 % des volumes sur le rail",
      "description": "Transférer 30 % de la consommation de la péniche vers le rail, effectif après 7 jours.",
-     "cout_moyen_eur": 868248.0,
-     "cout_p90_eur": 898709.0,
+     "cout_moyen_eur": 869771.0,
+     "cout_p90_eur": 900259.0,
      "transport_moyen_eur_t": 21.3,
      "proba_rupture": 0.0,
      "rupture_moyenne_t": 0.0,
-     "stock_min_jours_median": 11.1,
+     "stock_min_jours_median": 10.9,
      "nb_scenarios": 50,
-     "ecart_vs_statu_quo_eur": 56528.0,
+     "ecart_vs_statu_quo_eur": 45492.0,
      "sans_effet": false
     },
     {
      "option": "Rail et camions d'appoint",
      "description": "Bascule sur le rail, complétée par des camions tant que le rail n'est pas en place.",
-     "cout_moyen_eur": 877014.0,
-     "cout_p90_eur": 898988.0,
-     "transport_moyen_eur_t": 21.3,
+     "cout_moyen_eur": 878677.0,
+     "cout_p90_eur": 900259.0,
+     "transport_moyen_eur_t": 21.4,
      "proba_rupture": 0.0,
      "rupture_moyenne_t": 0.0,
-     "stock_min_jours_median": 11.1,
+     "stock_min_jours_median": 10.9,
      "nb_scenarios": 50,
-     "ecart_vs_statu_quo_eur": 65295.0,
+     "ecart_vs_statu_quo_eur": 54398.0,
      "sans_effet": false
     },
     {
      "option": "Avancer les péniches et basculer sur le rail",
      "description": "Combinaison des deux options précédentes.",
-     "cout_moyen_eur": 882165.0,
-     "cout_p90_eur": 913525.0,
-     "transport_moyen_eur_t": 21.1,
+     "cout_moyen_eur": 882614.0,
+     "cout_p90_eur": 913680.0,
+     "transport_moyen_eur_t": 21.2,
      "proba_rupture": 0.0,
      "rupture_moyenne_t": 0.0,
-     "stock_min_jours_median": 11.9,
+     "stock_min_jours_median": 11.5,
      "nb_scenarios": 50,
-     "ecart_vs_statu_quo_eur": 70445.0,
+     "ecart_vs_statu_quo_eur": 58335.0,
      "sans_effet": false
     },
     {
      "option": "Avancer des livraisons fluviales",
      "description": "Affréter des péniches en plus pendant 10 jours (jusqu'à 210 t/jour) tant qu'elles chargent encore.",
-     "cout_moyen_eur": 801737.0,
-     "cout_p90_eur": 1077438.0,
-     "transport_moyen_eur_t": 18.4,
-     "proba_rupture": 0.3,
-     "rupture_moyenne_t": 1065.0,
-     "stock_min_jours_median": 5.5,
+     "cout_moyen_eur": 815341.0,
+     "cout_p90_eur": 1132260.0,
+     "transport_moyen_eur_t": 18.5,
+     "proba_rupture": 0.34,
+     "rupture_moyenne_t": 1153.0,
+     "stock_min_jours_median": 4.8,
      "nb_scenarios": 50,
-     "ecart_vs_statu_quo_eur": -9983.0,
+     "ecart_vs_statu_quo_eur": -8938.0,
      "sans_effet": false
     },
     {
      "option": "Ne rien changer",
      "description": "On garde le plan d'approvisionnement actuel.",
-     "cout_moyen_eur": 811720.0,
-     "cout_p90_eur": 1115229.0,
-     "transport_moyen_eur_t": 18.5,
-     "proba_rupture": 0.32,
-     "rupture_moyenne_t": 1180.0,
-     "stock_min_jours_median": 5.2,
+     "cout_moyen_eur": 824279.0,
+     "cout_p90_eur": 1166888.0,
+     "transport_moyen_eur_t": 18.6,
+     "proba_rupture": 0.36,
+     "rupture_moyenne_t": 1251.0,
+     "stock_min_jours_median": 4.5,
      "nb_scenarios": 50,
      "ecart_vs_statu_quo_eur": 0.0,
      "sans_effet": false
@@ -366,9 +366,9 @@
    ],
    "recommandation": {
     "option": "Camions d'appoint",
-    "gain_moyen_vs_statu_quo_eur": 57464.0,
-    "proba_rupture_avant": 0.32,
-    "proba_rupture_apres": 0.06,
+    "gain_moyen_vs_statu_quo_eur": 65991.0,
+    "proba_rupture_avant": 0.36,
+    "proba_rupture_apres": 0.08,
     "a_valider_par": "le responsable logistique"
    }
   },
@@ -390,8 +390,8 @@
      "peniche": {
       "disponible": true,
       "station": "DUISBURG-RUHRORT",
-      "niveau_cm": 430.0,
-      "profondeur_chenal_cm": 483.0,
+      "niveau_cm": 415.0,
+      "profondeur_chenal_cm": 468.0,
       "taux_chargement": 1.0,
       "bateaux_pour_un": 1.0,
       "multiplicateur_fret": 1.0,
@@ -419,10 +419,10 @@
     "valeur_produits_eur_t": 380.0,
     "ble_rendu_eur_t": 238.1,
     "dont_fret_moyen_eur_t": 11.1,
-    "gaz_eur_t": 63.93,
+    "gaz_eur_t": 60.27,
     "carbone_eur_t": 3.5,
-    "marge_eur_t": 74.47,
-    "marge_eur_jour": 52129.0
+    "marge_eur_t": 78.13,
+    "marge_eur_jour": 54689.0
    },
    "sensibilites": {
     "base": {
@@ -430,30 +430,30 @@
      "valeur_produits_eur_t": 380.0,
      "ble_rendu_eur_t": 238.1,
      "dont_fret_moyen_eur_t": 11.1,
-     "gaz_eur_t": 63.93,
+     "gaz_eur_t": 60.27,
      "carbone_eur_t": 3.5,
-     "marge_eur_t": 74.47,
-     "marge_eur_jour": 52129.0
+     "marge_eur_t": 78.13,
+     "marge_eur_jour": 54689.0
     },
     "gaz_plus_20pct": {
-     "marge_eur_t": 61.68,
-     "ecart_eur_t": -12.79,
-     "ecart_eur_jour": -8953.0
+     "marge_eur_t": 66.07,
+     "ecart_eur_t": -12.06,
+     "ecart_eur_jour": -8442.0
     },
     "ble_plus_10eur": {
-     "marge_eur_t": 64.47,
+     "marge_eur_t": 68.13,
      "ecart_eur_t": -10.0,
      "ecart_eur_jour": -7000.0
     },
-    "rhin_a_410cm": {
-     "marge_eur_t": 74.47,
+    "rhin_a_395cm": {
+     "marge_eur_t": 78.13,
      "ecart_eur_t": 0.0,
      "ecart_eur_jour": 0.0
     },
     "combine": {
-     "marge_eur_t": 61.68,
-     "ecart_eur_t": -12.79,
-     "ecart_eur_jour": -8953.0
+     "marge_eur_t": 66.07,
+     "ecart_eur_t": -12.06,
+     "ecart_eur_jour": -8442.0
     }
    },
    "autonomie": {
@@ -468,10 +468,10 @@
     {
      "option": "Ne rien changer",
      "description": "On garde le plan d'approvisionnement actuel.",
-     "cout_moyen_eur": 429926.0,
-     "cout_p90_eur": 434536.0,
+     "cout_moyen_eur": 430046.0,
+     "cout_p90_eur": 434354.0,
      "transport_moyen_eur_t": 14.4,
-     "proba_rupture": 0.0,
+     "proba_rupture": 0.02,
      "rupture_moyenne_t": 0.0,
      "stock_min_jours_median": 10.0,
      "nb_scenarios": 50,
@@ -481,74 +481,74 @@
     {
      "option": "Camions d'appoint",
      "description": "Appeler jusqu'à 400 t/jour de camions (28 €/t de fret) dès que le stock passe sous sa cible (délai 2 jours).",
-     "cout_moyen_eur": 434957.0,
-     "cout_p90_eur": 436626.0,
+     "cout_moyen_eur": 435131.0,
+     "cout_p90_eur": 437016.0,
      "transport_moyen_eur_t": 14.5,
      "proba_rupture": 0.0,
      "rupture_moyenne_t": 0.0,
      "stock_min_jours_median": 10.0,
      "nb_scenarios": 50,
-     "ecart_vs_statu_quo_eur": 5031.0,
+     "ecart_vs_statu_quo_eur": 5086.0,
      "sans_effet": false
     },
     {
      "option": "Avancer des livraisons fluviales",
      "description": "Affréter des péniches en plus pendant 10 jours (jusqu'à 126 t/jour) tant qu'elles chargent encore.",
-     "cout_moyen_eur": 447098.0,
-     "cout_p90_eur": 451708.0,
+     "cout_moyen_eur": 447167.0,
+     "cout_p90_eur": 451526.0,
      "transport_moyen_eur_t": 14.2,
      "proba_rupture": 0.0,
      "rupture_moyenne_t": 0.0,
      "stock_min_jours_median": 10.2,
      "nb_scenarios": 50,
-     "ecart_vs_statu_quo_eur": 17172.0,
+     "ecart_vs_statu_quo_eur": 17121.0,
      "sans_effet": false
     },
     {
      "option": "Basculer 30 % des volumes sur le rail",
      "description": "Transférer 30 % de la consommation de la péniche vers le rail, effectif après 7 jours.",
-     "cout_moyen_eur": 536493.0,
-     "cout_p90_eur": 547554.0,
+     "cout_moyen_eur": 536573.0,
+     "cout_p90_eur": 547651.0,
      "transport_moyen_eur_t": 17.9,
      "proba_rupture": 0.0,
      "rupture_moyenne_t": 0.0,
      "stock_min_jours_median": 10.0,
      "nb_scenarios": 50,
-     "ecart_vs_statu_quo_eur": 106567.0,
+     "ecart_vs_statu_quo_eur": 106527.0,
      "sans_effet": false
     },
     {
      "option": "Avancer les péniches et basculer sur le rail",
      "description": "Combinaison des deux options précédentes.",
-     "cout_moyen_eur": 553665.0,
-     "cout_p90_eur": 564726.0,
+     "cout_moyen_eur": 553745.0,
+     "cout_p90_eur": 564823.0,
      "transport_moyen_eur_t": 17.6,
      "proba_rupture": 0.0,
      "rupture_moyenne_t": 0.0,
      "stock_min_jours_median": 10.2,
      "nb_scenarios": 50,
-     "ecart_vs_statu_quo_eur": 123739.0,
+     "ecart_vs_statu_quo_eur": 123699.0,
      "sans_effet": false
     },
     {
      "option": "Rail et camions d'appoint",
      "description": "Bascule sur le rail, complétée par des camions tant que le rail n'est pas en place.",
-     "cout_moyen_eur": 536493.0,
-     "cout_p90_eur": 547554.0,
+     "cout_moyen_eur": 536573.0,
+     "cout_p90_eur": 547651.0,
      "transport_moyen_eur_t": 17.9,
      "proba_rupture": 0.0,
      "rupture_moyenne_t": 0.0,
      "stock_min_jours_median": 10.0,
      "nb_scenarios": 50,
-     "ecart_vs_statu_quo_eur": 106567.0,
+     "ecart_vs_statu_quo_eur": 106527.0,
      "sans_effet": true
     }
    ],
    "recommandation": {
     "option": "Ne rien changer",
     "gain_moyen_vs_statu_quo_eur": -0.0,
-    "proba_rupture_avant": 0.0,
-    "proba_rupture_apres": 0.0,
+    "proba_rupture_avant": 0.02,
+    "proba_rupture_apres": 0.02,
     "a_valider_par": "le responsable logistique"
    }
   },
@@ -586,10 +586,10 @@
     "valeur_produits_eur_t": 380.0,
     "ble_rendu_eur_t": 243.27,
     "dont_fret_moyen_eur_t": 16.27,
-    "gaz_eur_t": 63.93,
+    "gaz_eur_t": 60.27,
     "carbone_eur_t": 3.5,
-    "marge_eur_t": 69.3,
-    "marge_eur_jour": 34650.0
+    "marge_eur_t": 72.96,
+    "marge_eur_jour": 36479.0
    },
    "sensibilites": {
     "base": {
@@ -597,18 +597,18 @@
      "valeur_produits_eur_t": 380.0,
      "ble_rendu_eur_t": 243.27,
      "dont_fret_moyen_eur_t": 16.27,
-     "gaz_eur_t": 63.93,
+     "gaz_eur_t": 60.27,
      "carbone_eur_t": 3.5,
-     "marge_eur_t": 69.3,
-     "marge_eur_jour": 34650.0
+     "marge_eur_t": 72.96,
+     "marge_eur_jour": 36479.0
     },
     "gaz_plus_20pct": {
-     "marge_eur_t": 56.51,
-     "ecart_eur_t": -12.79,
-     "ecart_eur_jour": -6395.0
+     "marge_eur_t": 60.9,
+     "ecart_eur_t": -12.06,
+     "ecart_eur_jour": -6030.0
     },
     "ble_plus_10eur": {
-     "marge_eur_t": 59.3,
+     "marge_eur_t": 62.96,
      "ecart_eur_t": -10.0,
      "ecart_eur_jour": -5000.0
     }

@@ -76,3 +76,6 @@
 {"horodatage": "2026-12-16T01:36:58", "type": "recommandation", "date": "2026-12-16", "usine": "A", "alerte": "ROUGE", "option": "Camions d'appoint", "proba_rupture_sans_action": 0.32}
 {"horodatage": "2026-12-16T01:36:58", "type": "recommandation", "date": "2026-12-16", "usine": "B", "alerte": "VERT", "option": "Ne rien changer", "proba_rupture_sans_action": 0.0}
 {"horodatage": "2026-12-16T01:36:58", "type": "recommandation", "date": "2026-12-16", "usine": "C", "alerte": "VERT", "option": "Ne rien changer", "proba_rupture_sans_action": 0.0}
+{"horodatage": "2026-12-16T16:20:44", "type": "recommandation", "date": "2026-12-16", "usine": "A", "alerte": "ROUGE", "option": "Camions d'appoint", "proba_rupture_sans_action": 0.36}
+{"horodatage": "2026-12-16T16:20:44", "type": "recommandation", "date": "2026-12-16", "usine": "B", "alerte": "VERT", "option": "Ne rien changer", "proba_rupture_sans_action": 0.02}
+{"horodatage": "2026-12-16T16:20:44", "type": "recommandation", "date": "2026-12-16", "usine": "C", "alerte": "VERT", "option": "Ne rien changer", "proba_rupture_sans_action": 0.0}
