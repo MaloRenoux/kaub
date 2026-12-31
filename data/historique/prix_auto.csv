@@ -73,4 +73,4 @@ gaz_ttf,63.99,EUR/MWh,2026-12-29,"Yahoo Finance, TTF=F (contrat à terme TTF)",F
 carbone_eua,76.5,EUR/t CO2,2026-12-30,"Yahoo Finance, CO2.L (titre adossé à des quotas EUA)",True
 gaz_ttf,63.705,EUR/MWh,2026-12-30,"Yahoo Finance, TTF=F (contrat à terme TTF)",False
 carbone_eua,78.0,EUR/t CO2,2026-12-31,"Yahoo Finance, CO2.L (titre adossé à des quotas EUA)",True
-gaz_ttf,65.99,EUR/MWh,2026-12-31,"Yahoo Finance, TTF=F (contrat à terme TTF)",False
+gaz_ttf,66.625,EUR/MWh,2026-12-31,"Yahoo Finance, TTF=F (contrat à terme TTF)",False
